@@ -1,0 +1,15 @@
+{
+  "eda": {
+    "n_rows": 440,
+    "n_cols": 9,
+    "missing": 0
+  },
+  "evaluation": {
+    "best_model": "KMeans(k=3)",
+    "models": {
+      "KMeans(k=3)": {
+        "silhouette_score": 0.3715
+      }
+    }
+  }
+}
